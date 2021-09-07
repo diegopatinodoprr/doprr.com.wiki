@@ -1,1 +1,0 @@
-ici tou les liens rapides
